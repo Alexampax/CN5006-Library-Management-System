@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Σύνδεση | Δημοτική Βιβλιοθήκη</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+
+  <body>
+    <!-- Login Section -->
+    <section class="section auth-section">
+      <div class="container">
+        <div class="auth-card">
+          <div class="auth-header">
+            <a href="index.html" class="brand"> LIBRARY </a>
+
+            <h1 class="title is-3">Καλώς ήρθες ξανά!</h1>
+
+            <p>Συνδέσου στον λογαριασμό σου.</p>
+          </div>
+
+          <!-- Login Form -->
+          <form action="login.php" method="POST">
+            <!-- Email -->
+            <div class="field">
+              <label class="label" for="email"> Email </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="example@email.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Password -->
+            <div class="field">
+              <label class="label" for="password"> Password </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Ο κωδικός σου"
+                  autocomplete="current-password"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="field mt-5">
+              <button type="submit" class="button is-link is-fullwidth">
+                Σύνδεση
+              </button>
+            </div>
+          </form>
+
+          <div class="auth-footer">
+            Δεν έχεις λογαριασμό;
+
+            <a href="register.html"> Εγγραφή </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

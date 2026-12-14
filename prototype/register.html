@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Εγγραφή | Δημοτική Βιβλιοθήκη</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+
+    <link rel="stylesheet" href="./assets/style.css" />
+    <script src="./assets/main.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Registration Section -->
+    <section class="section auth-section">
+      <div class="container">
+        <div class="auth-card">
+          <div class="auth-header">
+            <a href="index.html" class="brand"> LIBRARY </a>
+
+            <h1 class="title is-3">Δημιουργία λογαριασμού</h1>
+
+            <p>Γίνε μέλος της δημοτικής μας βιβλιοθήκης.</p>
+          </div>
+
+          <!-- Registration Form -->
+          <form
+            id="registerForm"
+            action="register.php"
+            method="POST"
+            autocomplete="off"
+          >
+            <!-- Username -->
+            <div class="field">
+              <label class="label" for="username"> Username </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="text"
+                  id="username"
+                  name="username"
+                  placeholder="Το όνομα χρήστη σου"
+                  autocomplete="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="field">
+              <label class="label" for="email"> Email </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="example@email.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Password -->
+            <div class="field">
+              <label class="label" for="password"> Password </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Δημιούργησε κωδικό"
+                  autocomplete="new-password"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Role -->
+            <div class="field">
+              <label class="label" for="role"> Επιλογή ρόλου </label>
+
+              <div class="control">
+                <div class="select is-fullwidth">
+                  <select id="role" name="role" required>
+                    <option value="" selected disabled>
+                      Επίλεξε τον ρόλο σου
+                    </option>
+
+                    <option value="member">Μέλος</option>
+
+                    <option value="librarian">Βιβλιοθηκονόμος</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Registration Code -->
+            <div class="field">
+              <label class="label" for="registration_code">
+                Ειδικός κωδικός εγγραφής
+              </label>
+
+              <div class="control">
+                <input
+                  class="input"
+                  type="password"
+                  id="registration_code"
+                  name="registration_code"
+                  placeholder="Εισήγαγε τον κωδικό εγγραφής"
+                  autocomplete="off"
+                  required
+                />
+              </div>
+
+              <p class="help">
+                Ο κωδικός παρέχεται από τη διεύθυνση της βιβλιοθήκης.
+              </p>
+            </div>
+            <p
+              id="registerMessage"
+              class="help"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <!-- Submit -->
+            <div class="field mt-5">
+              <button type="submit" class="button is-link is-fullwidth">
+                Δημιουργία λογαριασμού
+              </button>
+            </div>
+          </form>
+
+          <div class="auth-footer">
+            Έχεις ήδη λογαριασμό;
+
+            <a href="login.html"> Σύνδεση </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

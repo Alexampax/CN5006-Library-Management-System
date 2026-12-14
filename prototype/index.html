@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LibrarySystem</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+
+    <!-- Leaflet JavaScript -->
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+      defer
+    ></script>
+    <link rel="stylesheet" href="./assets/style.css" />
+
+    <!-- JavaScript -->
+    <script src="./assets/main.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar is-white site-navbar" role="navigation">
+      <div class="container">
+        <!-- logo -->
+        <div class="navbar-brand">
+          <a class="navbar-item brand" href="index.html"> LIBRARY </a>
+
+          <!-- Mobile -->
+          <a
+            role="button"
+            class="navbar-burger"
+            aria-label="menu"
+            aria-expanded="false"
+            data-target="mainNavbar"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </a>
+        </div>
+
+        <!-- Navigation -->
+        <div id="mainNavbar" class="navbar-menu">
+          <div class="navbar-start">
+            <a class="navbar-item" href="#home"> Αρχική </a>
+
+            <a class="navbar-item" href="#about"> Η Βιβλιοθήκη </a>
+
+            <a class="navbar-item" href="#services"> Υπηρεσίες </a>
+
+            <a class="navbar-item" href="#location"> Επικοινωνία </a>
+          </div>
+
+          <div class="navbar-end">
+            <div class="navbar-item">
+              <div class="buttons">
+                <a href="login.php" class="button is-light"> Σύνδεση </a>
+
+                <a href="register.html" class="button is-link"> Εγγραφή </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <!-- Left Content -->
+          <div class="column is-6 hero-content">
+            <p class="hero-label">ΚΑΛΩΣ ΗΡΘΑΤΕ ΣΤΗ ΒΙΒΛΙΟΘΗΚΗ ΜΑΣ</p>
+
+            <h1 class="title is-1 hero-title">
+              Ανακάλυψε έναν κόσμο
+              <span>γεμάτο γνώση.</span>
+            </h1>
+
+            <p class="subtitle hero-description">
+              Η δημοτική μας βιβλιοθήκη είναι ένας χώρος γνώσης, πολιτισμού και
+              δημιουργίας. Ανακάλυψε βιβλία, διάβασε και εξερεύνησε νέες ιδέες.
+            </p>
+
+            <div class="buttons hero-buttons">
+              <a href="#about" class="button is-link">
+                Ανακάλυψε τη βιβλιοθήκη
+              </a>
+
+              <a href="register.html" class="button is-light"> Γίνε μέλος </a>
+            </div>
+          </div>
+
+          <!-- Right Image -->
+          <div class="column is-6">
+            <div class="hero-image-wrapper">
+              <img
+                src="./assets/images/library-hall.webp"
+                alt="Φωτεινό αναγνωστήριο με ξύλινα ράφια και μεγάλα τοξωτά παράθυρα"
+                fetchpriority="high"
+                class="hero-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="columns is-vcentered is-variable is-6">
+          <!-- About Image -->
+          <div class="column is-6">
+            <div class="about-image-wrapper">
+              <img
+                src="./assets/images/library-reader.webp"
+                alt="Νεαρή γυναίκα διαβάζει ένα βιβλίο δίπλα στο παράθυρο της βιβλιοθήκης"
+                loading="lazy"
+                class="about-image"
+              />
+            </div>
+          </div>
+
+          <!-- About Content -->
+          <div class="column is-6 about-content">
+            <p class="section-label">ABOUT OUR LIBRARY</p>
+
+            <h2 class="title is-2 about-title">
+              Ένας χώρος γνώσης,
+              <span>πολιτισμού και έμπνευσης.</span>
+            </h2>
+
+            <p class="about-description">
+              Η δημοτική βιβλιοθήκη αποτελεί έναν χώρο συνάντησης, μάθησης και
+              δημιουργίας. Στόχος μας είναι να προσφέρουμε πρόσβαση στη γνώση,
+              να ενθαρρύνουμε την ανάγνωση και να φέρνουμε τους ανθρώπους πιο
+              κοντά στον πολιτισμό.
+            </p>
+
+            <p class="about-description">
+              Εξερεύνησε τον κόσμο των βιβλίων και ανακάλυψε νέες ιδέες μέσα από
+              τη συλλογή και τις δραστηριότητες της βιβλιοθήκης.
+            </p>
+
+            <a href="#services" class="button is-link about-button">
+              Ανακάλυψε τις υπηρεσίες μας
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="services-header">
+          <p class="section-label">OUR SERVICES</p>
+
+          <h2 class="title is-2">
+            Όλα όσα χρειάζεσαι
+            <span>σε έναν χώρο.</span>
+          </h2>
+
+          <p class="services-intro">
+            Ανακάλυψε τις υπηρεσίες που προσφέρει η δημοτική μας βιβλιοθήκη.
+          </p>
+        </div>
+
+        <!-- Service Cards -->
+        <div class="columns is-variable is-5">
+          <!-- Card 1 -->
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <h3 class="title is-4">Δανεισμός βιβλίων</h3>
+
+                <p>
+                  Εξερεύνησε τη συλλογή μας και ανακάλυψε βιβλία για κάθε
+                  ενδιαφέρον και ηλικία.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="fa-solid fa-bookmark"></i>
+                </div>
+
+                <h3 class="title is-4">Κρατήσεις βιβλίων</h3>
+
+                <p>
+                  Βρες το βιβλίο που αναζητάς και εξασφάλισε το αντίτυπό σου
+                  μέσω κράτησης.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="fa-solid fa-users"></i>
+                </div>
+
+                <h3 class="title is-4">Πολιτιστικές δράσεις</h3>
+
+                <p>
+                  Συμμετείχε σε δράσεις, εκπαιδευτικές δραστηριότητες και
+                  εκδηλώσεις.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Location Section -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="columns is-vcentered is-variable is-6">
+          <!-- Location Information -->
+          <div class="column is-4">
+            <p class="section-label">FIND US</p>
+
+            <h2 class="title is-2 location-title">
+              Επισκέψου τη
+              <span>βιβλιοθήκη μας.</span>
+            </h2>
+
+            <p class="location-description">
+              Είμαστε εδώ για να σε καλωσορίσουμε στον κόσμο της γνώσης και της
+              ανάγνωσης. Βρες μας στον χάρτη και έλα να μας γνωρίσεις.
+            </p>
+
+            <div class="location-info">
+              <div class="location-info-item">
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+                  <strong>Τοποθεσία</strong>
+                  <p>Ακαδημίας 42, Αθήνα 106 72</p>
+                </div>
+              </div>
+
+              <div class="location-info-item">
+                <i class="fa-solid fa-clock"></i>
+
+                <div>
+                  <strong>Ωράριο λειτουργίας</strong>
+                  <p>10:00 - 21:00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Map -->
+          <div class="column is-8">
+            <div class="map-wrapper">
+              <div id="library-map"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
